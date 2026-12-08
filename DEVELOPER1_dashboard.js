@@ -275,7 +275,7 @@ function renderCommonUI() {
 
     const brand = document.createElement("a");
     brand.className = "navbar-brand";
-    brand.href = "index.html";
+    brand.href = "DEVELOPER1_index.html";
     brand.textContent = "PlacementManager";
     wrapper.appendChild(brand);
 
@@ -299,7 +299,7 @@ function renderCommonUI() {
     const list = document.createElement("ul");
     list.className = "navbar-nav ms-auto mb-2 mb-md-0";
     const links = [
-      { label: "Dashboard", href: "index.html", page: "dashboard" },
+      { label: "Dashboard", href: "DEVELOPER1_index.html", page: "dashboard" },
       { label: "Students", href: "students.html", page: "students" },
       { label: "Shortlist", href: "shortlist.html", page: "shortlist" }
     ];
